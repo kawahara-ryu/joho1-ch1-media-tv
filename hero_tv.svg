@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540">
+  <defs>
+    <linearGradient id="bgWall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+    <linearGradient id="floorGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- スタジオ背景 -->
+  <rect width="960" height="540" fill="url(#bgWall)"/>
+  <!-- ポップなスタジオ光パネル -->
+  <rect x="28" y="28" width="210" height="128" rx="14" fill="#0891b2" stroke="#111827" stroke-width="6"/>
+  <rect x="44" y="44" width="178" height="96" rx="8" fill="#ecfeff" stroke="#111827" stroke-width="4"/>
+  <!-- 左モニター内：棒グラフ -->
+  <rect x="64" y="96" width="24" height="36" fill="#db2777" stroke="#111827" stroke-width="3"/>
+  <rect x="98" y="74" width="24" height="58" fill="#facc15" stroke="#111827" stroke-width="3"/>
+  <rect x="132" y="60" width="24" height="72" fill="#22c55e" stroke="#111827" stroke-width="3"/>
+  <rect x="166" y="84" width="24" height="48" fill="#0891b2" stroke="#111827" stroke-width="3"/>
+
+  <!-- 中央上部：スタジオONランプ（文字なし） -->
+  <rect x="370" y="24" width="220" height="54" rx="14" fill="#ef4444" stroke="#111827" stroke-width="6"/>
+  <circle cx="408" cy="51" r="14" fill="#fef08a" stroke="#111827" stroke-width="4"/>
+  <rect x="438" y="38" width="128" height="26" rx="8" fill="#fee2e2" stroke="#111827" stroke-width="4"/>
+
+  <!-- 右モニター：泡（フィルターバブル）とハートアイコン -->
+  <rect x="706" y="28" width="226" height="140" rx="14" fill="#db2777" stroke="#111827" stroke-width="6"/>
+  <rect x="722" y="44" width="194" height="108" rx="8" fill="#fdf2f8" stroke="#111827" stroke-width="4"/>
+  <circle cx="776" cy="96" r="34" fill="#fbcfe8" stroke="#db2777" stroke-width="4"/>
+  <circle cx="854" cy="86" r="24" fill="#cffafe" stroke="#0891b2" stroke-width="4"/>
+  <circle cx="868" cy="126" r="16" fill="#fef08a" stroke="#ca8a04" stroke-width="3.5"/>
+  <!-- ハート -->
+  <path d="M776 112 C760 100 754 88 764 80 C770 75 776 81 776 85 C776 81 782 75 788 80 C798 88 792 100 776 112 Z" fill="#ef4444" stroke="#111827" stroke-width="3"/>
+
+  <!-- スタジオ床＆卓 -->
+  <rect x="0" y="355" width="960" height="185" fill="url(#floorGrad)" stroke="#111827" stroke-width="6"/>
+  <!-- 放送ミキサー卓（背景中央） -->
+  <rect x="330" y="290" width="290" height="90" rx="14" fill="#475569" stroke="#111827" stroke-width="6"/>
+  <rect x="352" y="308" width="246" height="28" rx="6" fill="#0f172a" stroke="#111827" stroke-width="3"/>
+  <circle cx="378" cy="356" r="10" fill="#ef4444" stroke="#111827" stroke-width="3"/>
+  <circle cx="412" cy="356" r="10" fill="#22c55e" stroke="#111827" stroke-width="3"/>
+  <circle cx="446" cy="356" r="10" fill="#facc15" stroke="#111827" stroke-width="3"/>
+  <circle cx="480" cy="356" r="10" fill="#38bdf8" stroke="#111827" stroke-width="3"/>
+  <rect x="520" y="346" width="60" height="20" rx="5" fill="#db2777" stroke="#111827" stroke-width="3"/>
+
+  <!-- 背景カメオ①：虚無おにぎりプロデューサー -->
+  <g transform="translate(415, 210)">
+    <path d="M0,-58 C34,-58 58,10 52,58 C48,74 -48,74 -52,58 C-58,10 -34,-58 0,-58 Z" fill="#ffffff" stroke="#111827" stroke-width="6"/>
+    <!-- 海苔 -->
+    <rect x="-24" y="26" width="48" height="44" rx="6" fill="#1e293b" stroke="#111827" stroke-width="5"/>
+    <!-- ヘッドホン -->
+    <path d="M-46,4 C-48,-58 48,-58 46,4" fill="none" stroke="#facc15" stroke-width="8"/>
+    <rect x="-56" y="-8" width="16" height="32" rx="7" fill="#db2777" stroke="#111827" stroke-width="4"/>
+    <rect x="40" y="-8" width="16" height="32" rx="7" fill="#db2777" stroke="#111827" stroke-width="4"/>
+    <!-- 虚無目 -->
+    <circle cx="-15" cy="-4" r="10" fill="#fff" stroke="#111827" stroke-width="3.5"/>
+    <circle cx="15" cy="-4" r="10" fill="#fff" stroke="#111827" stroke-width="3.5"/>
+    <circle cx="-13" cy="-4" r="2.5" fill="#111827"/>
+    <circle cx="17" cy="-4" r="2.5" fill="#111827"/>
+    <line x1="-10" y1="14" x2="10" y2="14" stroke="#111827" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- 背景カメオ②：虚無たこ焼きカメラマン -->
+  <g transform="translate(555, 224)">
+    <circle cx="0" cy="14" r="46" fill="#d97706" stroke="#111827" stroke-width="6"/>
+    <!-- ソース＆青のり -->
+    <path d="M-40,-4 C-25,-34 25,-34 40,-4 C28,6 16,-4 4,4 C-8,12 -22,-2 -40,-4 Z" fill="#7c2d12" stroke="#111827" stroke-width="4"/>
+    <circle cx="-16" cy="-16" r="3" fill="#22c55e"/>
+    <circle cx="8" cy="-20" r="3" fill="#22c55e"/>
+    <circle cx="22" cy="-12" r="3" fill="#22c55e"/>
+    <!-- 虚無目 -->
+    <circle cx="-15" cy="16" r="9" fill="#fff" stroke="#111827" stroke-width="3.5"/>
+    <circle cx="15" cy="16" r="9" fill="#fff" stroke="#111827" stroke-width="3.5"/>
+    <circle cx="-16" cy="16" r="2.3" fill="#111827"/>
+    <circle cx="14" cy="16" r="2.3" fill="#111827"/>
+    <path d="M-6,33 L6,33" stroke="#111827" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- 主役左：チルペンギンAD（無気力・虚無三白眼・ヘッドセット・カンペボード） -->
+  <g transform="translate(215, 318)">
+    <!-- 体 -->
+    <ellipse cx="0" cy="40" rx="108" ry="126" fill="#2563eb" stroke="#111827" stroke-width="7"/>
+    <!-- お腹 -->
+    <ellipse cx="0" cy="60" rx="74" ry="96" fill="#ffffff" stroke="#111827" stroke-width="5"/>
+    <!-- 翼左（カンペボード持ち） -->
+    <ellipse cx="-102" cy="46" rx="28" ry="54" transform="rotate(18 -102 46)" fill="#2563eb" stroke="#111827" stroke-width="6"/>
+    <!-- カンペボード -->
+    <rect x="-175" y="-26" width="96" height="118" rx="10" transform="rotate(-8 -127 33)" fill="#fef9c3" stroke="#111827" stroke-width="6"/>
+    <rect x="-148" y="-34" width="42" height="16" rx="5" transform="rotate(-8 -127 33)" fill="#64748b" stroke="#111827" stroke-width="4"/>
+    <line x1="-156" y1="6" x2="-96" y2="-2" stroke="#111827" stroke-width="5" stroke-linecap="round"/>
+    <line x1="-152" y1="28" x2="-92" y2="20" stroke="#111827" stroke-width="5" stroke-linecap="round"/>
+    <line x1="-148" y1="50" x2="-106" y2="44" stroke="#db2777" stroke-width="5" stroke-linecap="round"/>
+    <!-- 翼右（脱力垂れ） -->
+    <ellipse cx="100" cy="56" rx="26" ry="52" transform="rotate(-16 100 56)" fill="#2563eb" stroke="#111827" stroke-width="6"/>
+    <!-- 頭 -->
+    <circle cx="0" cy="-70" r="82" fill="#2563eb" stroke="#111827" stroke-width="7"/>
+    <ellipse cx="0" cy="-58" rx="64" ry="56" fill="#ffffff"/>
+    <!-- インカムヘッドセット（斜め） -->
+    <path d="M-82,-76 C-76,-162 76,-162 82,-76" fill="none" stroke="#111827" stroke-width="10"/>
+    <rect x="-94" y="-92" width="22" height="44" rx="9" fill="#0891b2" stroke="#111827" stroke-width="5"/>
+    <path d="M-80,-60 Q-48,-24 -12,-34" fill="none" stroke="#111827" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="-10" cy="-34" r="7" fill="#111827"/>
+    <!-- 虚無三白眼（死んだ目＋重い上まぶた） -->
+    <circle cx="-28" cy="-74" r="22" fill="#ffffff" stroke="#111827" stroke-width="5"/>
+    <circle cx="28" cy="-74" r="22" fill="#ffffff" stroke="#111827" stroke-width="5"/>
+    <circle cx="-24" cy="-70" r="4" fill="#111827"/>
+    <circle cx="32" cy="-70" r="4" fill="#111827"/>
+    <!-- 重い半目まぶた -->
+    <path d="M-50,-78 L-6,-78 A22,22 0 0 0 -50,-78 Z" fill="#93c5fd" stroke="#111827" stroke-width="4"/>
+    <path d="M6,-78 L50,-78 A22,22 0 0 0 6,-78 Z" fill="#93c5fd" stroke="#111827" stroke-width="4"/>
+    <!-- くちばし -->
+    <ellipse cx="0" cy="-46" rx="22" ry="12" fill="#f59e0b" stroke="#111827" stroke-width="5"/>
+    <line x1="-18" y1="-46" x2="18" y2="-46" stroke="#111827" stroke-width="3.5"/>
+    <!-- 汗マーク -->
+    <path d="M66,-110 C78,-94 78,-80 66,-80 C54,-80 54,-94 66,-110 Z" fill="#38bdf8" stroke="#111827" stroke-width="4"/>
+  </g>
+
+  <!-- 主役右：インフルエンサー・ボクバナナ（自撮りスマホ＆ずれたネオンサングラス＆泡/ハート） -->
+  <g transform="translate(745, 318)">
+    <!-- 浮遊通知ハート＆バブル -->
+    <circle cx="-94" cy="-118" r="22" fill="#fce7f3" stroke="#db2777" stroke-width="4"/>
+    <path d="M-94,-108 C-104,-116 -108,-124 -101,-128 C-97,-130 -94,-126 -94,-124 C-94,-126 -91,-130 -87,-128 C-80,-124 -84,-116 -94,-108 Z" fill="#ef4444"/>
+    <circle cx="110" cy="-126" r="18" fill="#cffafe" stroke="#0891b2" stroke-width="4"/>
+    <circle cx="122" cy="-78" r="13" fill="#fef08a" stroke="#ca8a04" stroke-width="3.5"/>
+
+    <!-- バナナ本体 -->
+    <path d="M-24,-158 C-4,-170 28,-160 36,-126 C56,-40 68,68 42,150 C28,176 -26,178 -44,146 C-62,84 -50,-40 -34,-128 Z" fill="#facc15" stroke="#111827" stroke-width="7"/>
+    <!-- 茎 -->
+    <path d="M-6,-162 L14,-162 L18,-190 L-8,-188 Z" fill="#854d0e" stroke="#111827" stroke-width="6"/>
+    <!-- めくれた皮（前髪風） -->
+    <path d="M-38,-108 C-74,-96 -82,-54 -56,-42 C-42,-36 -38,-68 -36,-90 Z" fill="#fef08a" stroke="#111827" stroke-width="5"/>
+    <path d="M36,-106 C74,-90 80,-48 54,-38 C42,-34 38,-66 36,-88 Z" fill="#fef08a" stroke="#111827" stroke-width="5"/>
+
+    <!-- 虚無目 -->
+    <circle cx="-18" cy="-64" r="18" fill="#ffffff" stroke="#111827" stroke-width="5"/>
+    <circle cx="22" cy="-64" r="18" fill="#ffffff" stroke="#111827" stroke-width="5"/>
+    <circle cx="-15" cy="-64" r="3.5" fill="#111827"/>
+    <circle cx="25" cy="-64" r="3.5" fill="#111827"/>
+
+    <!-- ずれたマゼンタサングラス -->
+    <g transform="translate(2, -44) rotate(6)">
+      <rect x="-46" y="-8" width="38" height="22" rx="7" fill="#db2777" stroke="#111827" stroke-width="4.5" opacity="0.92"/>
+      <rect x="8" y="-8" width="38" height="22" rx="7" fill="#db2777" stroke="#111827" stroke-width="4.5" opacity="0.92"/>
+      <line x1="-8" y1="2" x2="8" y2="2" stroke="#111827" stroke-width="4.5"/>
+    </g>
+
+    <!-- 虚無口＋一本前歯 -->
+    <line x1="-18" y1="-8" x2="20" y2="-8" stroke="#111827" stroke-width="4.5" stroke-linecap="round"/>
+    <rect x="2" y="-8" width="11" height="12" rx="2" fill="#ffffff" stroke="#111827" stroke-width="3.5"/>
+
+    <!-- 棒腕＋自撮りスマホ -->
+    <path d="M-48,16 Q-92,10 -106,-28" fill="none" stroke="#111827" stroke-width="7" stroke-linecap="round"/>
+    <g transform="translate(-112, -52) rotate(-14)">
+      <rect x="-24" y="-42" width="48" height="82" rx="10" fill="#0f172a" stroke="#111827" stroke-width="5"/>
+      <rect x="-17" y="-32" width="34" height="58" rx="4" fill="#38bdf8"/>
+      <circle cx="0" cy="-4" r="10" fill="#fef08a"/>
+      <circle cx="0" cy="33" r="3.5" fill="#94a3b8"/>
+    </g>
+    <!-- もう片腕（ピース風） -->
+    <path d="M52,22 Q94,20 104,-6" fill="none" stroke="#111827" stroke-width="7" stroke-linecap="round"/>
+  </g>
+</svg>
+

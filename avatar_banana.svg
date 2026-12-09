@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#ec4899"/>
+  <!-- ポップ集中線（太陽） -->
+  <polygon points="200,200 160,0 240,0" fill="#f472b6"/>
+  <polygon points="200,200 400,150 400,250" fill="#f472b6"/>
+  <polygon points="200,200 150,400 250,400" fill="#f472b6"/>
+  <polygon points="200,200 0,150 0,250" fill="#f472b6"/>
+  <circle cx="72" cy="80" r="18" fill="#fef08a" stroke="#111827" stroke-width="5"/>
+  <circle cx="332" cy="92" r="14" fill="#cffafe" stroke="#111827" stroke-width="5"/>
+
+  <!-- ボクバナナ バストアップ -->
+  <path d="M188,68 L218,68 L224,26 L186,30 Z" fill="#854d0e" stroke="#111827" stroke-width="8"/>
+  <path d="M148,78 C178,56 232,62 248,108 C278,200 288,318 264,412 L134,412 C116,312 124,186 148,78 Z" fill="#facc15" stroke="#111827" stroke-width="10"/>
+  <!-- めくれ皮 -->
+  <path d="M140,148 C82,162 72,224 112,240 C134,248 136,200 140,170 Z" fill="#fef08a" stroke="#111827" stroke-width="7"/>
+  <path d="M258,150 C318,166 326,226 286,242 C264,250 262,202 258,172 Z" fill="#fef08a" stroke="#111827" stroke-width="7"/>
+
+  <!-- 虚無目 -->
+  <circle cx="168" cy="188" r="28" fill="#ffffff" stroke="#111827" stroke-width="7"/>
+  <circle cx="236" cy="188" r="28" fill="#ffffff" stroke="#111827" stroke-width="7"/>
+  <circle cx="172" cy="188" r="5" fill="#111827"/>
+  <circle cx="240" cy="188" r="5" fill="#111827"/>
+
+  <!-- ずれたネオンサングラス -->
+  <g transform="translate(202, 224) rotate(7)">
+    <rect x="-74" y="-14" width="60" height="34" rx="10" fill="#0891b2" stroke="#111827" stroke-width="7"/>
+    <rect x="14" y="-14" width="60" height="34" rx="10" fill="#0891b2" stroke="#111827" stroke-width="7"/>
+    <line x1="-14" y1="2" x2="14" y2="2" stroke="#111827" stroke-width="7"/>
+  </g>
+
+  <!-- 口＋一本前歯 -->
+  <line x1="168" y1="286" x2="234" y2="286" stroke="#111827" stroke-width="7" stroke-linecap="round"/>
+  <rect x="206" y="286" width="18" height="20" rx="3" fill="#ffffff" stroke="#111827" stroke-width="5.5"/>
+</svg>
+

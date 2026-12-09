@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>バズりペンギンの情報社会テレビ局 〜フェイクと泡をぶっ壊せ！〜 | 高校情報I 第1章</title>
+    <meta name="description" content="高校情報I 第1章（p.4〜p.11）『情報と情報社会』を脱力テレビ局で完全体験！データ・情報・知識、Society 5.0、AI・IoT・VR/AR/MR、情報の3特性拡散シミュレータ、フィルターバブル＆エコーチェンバー体験、共通テスト昇進試験8問。">
+    <link rel="stylesheet" href="./lego-base.css">
+    <link rel="stylesheet" href="./lego-suite.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <!-- テレビ局 ON AIR ヘッダー -->
+    <header class="app-header">
+        <div class="onair-ribbon" aria-hidden="true">
+            <span class="onair-dot"></span> ON AIR // CH.01 INFO-I BROADCAST STUDIO (教科書 第1章 p.4〜p.11)
+        </div>
+        <div class="header-inner">
+            <div class="brand-area">
+                <span class="brand-badge">1章・情報社会</span>
+                <span class="brand-title">📺 バズりペンギンの情報社会テレビ局</span>
+            </div>
+            <div class="header-controls">
+                <button type="button" id="btn-suite-mock" class="ctrl-btn tora-btn">📋 共通テスト演習</button>
+                <button type="button" id="btn-suite-hub" class="ctrl-btn tora-btn">🔥 特訓＆推し</button>
+                <button type="button" id="btn-tora" class="ctrl-btn tora-btn">📘 虎の巻</button>
+                <button type="button" id="btn-bgm" class="ctrl-btn" aria-pressed="false">🎵 BGM: OFF</button>
+                <button type="button" id="btn-se" class="ctrl-btn is-on" aria-pressed="true">🔊 SE: ON</button>
+                <button type="button" id="btn-home" class="ctrl-btn">📺 表紙</button>
+            </div>
+        </div>
+        <nav class="stepper-bar" id="studio-stepper" aria-label="収録進行度">
+            <button type="button" class="step-pill active" data-step="rec1">📊 ①データ→知識</button>
+            <button type="button" class="step-pill" data-step="rec2" disabled>🤖 ②AI・IoT・XR</button>
+            <button type="button" class="step-pill" data-step="rec3" disabled>🔥 ③拡散シミュレータ</button>
+            <button type="button" class="step-pill" data-step="rec4" disabled>🫧 ④泡とデマ鑑定</button>
+            <button type="button" class="step-pill" data-step="rec5" disabled>🎓 ⑤昇進試験8問</button>
+        </nav>
+    </header>
+
+    <!-- ON AIR スタンプ演出 -->
+    <div id="stamp-overlay" class="stamp-overlay" aria-hidden="true">
+        <div class="studio-stamp" id="stamp-label">収録OK!</div>
+    </div>
+
+    <main class="app-main">
+        <!-- ========== タイトル画面 ========== -->
+        <section id="screen-title" class="screen active">
+            <div class="studio-card">
+                <div class="hero-banner-wrap">
+                    <img src="./hero_tv.svg" alt="バズりペンギンの情報社会テレビ局">
+                    <div class="hero-overlay-tag">📺 第1章 p.4〜p.11：情報社会・AI/IoT・拡散・フィルターバブル</div>
+                </div>
+
+                <div class="title-head">
+                    <h1>バズりペンギンの情報社会テレビ局</h1>
+                    <p class="title-sub">データ→情報→知識・AI/XR・SNS炎上の残存性・フィルターバブルの泡をライブ実験でぶっ壊せ！</p>
+                </div>
+
+                <div class="duo-intro">
+                    <div class="char-bubble">
+                        <img class="char-avatar" src="./avatar_penguin.svg" alt="チルペンギンAD">
+                        <div>
+                            <div class="char-name">🐧 チルペンギンAD（時給1,050円・定時退勤希望）</div>
+                            <p class="char-line">特番の収録とボクバナナの炎上監視を任されたペン…さっさと放送を終えてココア飲んで寝たいペン…</p>
+                        </div>
+                    </div>
+                    <div class="char-bubble banana">
+                        <img class="char-avatar" src="./avatar_banana.svg" alt="インフルエンサー・ボクバナナ">
+                        <div>
+                            <div class="char-name">🍌 インフルエンサー・ボクバナナ（自称バズ王）</div>
+                            <p class="char-line">いいねが止まらないバナナ！消せば全部チャラだし、ぼくのタイムラインみんな賛成派だから絶対正しいバナナ〜！</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="phase-map-grid">
+                    <div class="phase-map-item"><span>📊</span>収録①<br>データ→知識</div>
+                    <div class="phase-map-item"><span>🤖</span>収録②<br>AI・IoT・XR</div>
+                    <div class="phase-map-item"><span>🔥</span>収録③<br>SNS拡散実験</div>
+                    <div class="phase-map-item"><span>🫧</span>収録④<br>泡とデマ鑑定</div>
+                    <div class="phase-map-item"><span>🎓</span>収録⑤<br>昇進試験8問</div>
+                </div>
+
+                <div class="btn-row">
+                    <button type="button" id="btn-start-game" class="btn-primary pulse-cta">🎬 特番収録をスタート！（収録①へ）</button>
+                    <button type="button" id="btn-title-tora" class="btn-secondary">📘 先に虎の巻を見る</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== 収録①：データ → 情報 → 知識 ＆ Society 5.0（p.4〜5） ========== -->
+        <section id="screen-rec1" class="screen">
+            <div class="studio-card">
+                <div class="phase-head">
+                    <span class="phase-tag">REC 01 // p.4-5</span>
+                    <h2 class="phase-title">データ → 情報 → 知識 ＆ Society 5.0 番組構成ラボ</h2>
+                    <span class="phase-sub-badge" id="r1-sub-badge">STEP 1/2：知識ピラミッド構築</span>
+                </div>
+
+                <div class="talk-strip" id="r1-talk">
+                    <img id="r1-avatar" src="./avatar_penguin.svg" alt="チルペンギンAD">
+                    <div>
+                        <div class="talk-meta" id="r1-speaker">🐧 チルペンギンAD</div>
+                        <p class="talk-text" id="r1-line">ニュース原稿を作る基本だペン！下の3枚のカードを「<strong>データ → 情報 → 知識</strong>」の正しい段へ並べるペン！</p>
+                    </div>
+                </div>
+
+                <!-- STEP 1-A：データ→情報→知識パズル -->
+                <div id="r1-stepA-area">
+                    <div class="pyramid-grid" id="r1-slots">
+                        <div class="tier-slot" data-tier="data">
+                            <div class="tier-head">① データ（事実の記録）</div>
+                            <div class="tier-body" id="slot-data">ここをクリックして配置</div>
+                        </div>
+                        <div class="tier-slot" data-tier="info">
+                            <div class="tier-head">② 情報（意味付け・判断材料）</div>
+                            <div class="tier-body" id="slot-info">ここをクリックして配置</div>
+                        </div>
+                        <div class="tier-slot" data-tier="know">
+                            <div class="tier-head">③ 知識（課題解決へ体系化）</div>
+                            <div class="tier-body" id="slot-know">ここをクリックして配置</div>
+                        </div>
+                    </div>
+
+                    <div class="card-tray-head">🃏 手札カード（カードを選んでから上の枠をクリック！ または順番にクリック）</div>
+                    <div class="card-tray" id="r1-card-tray"></div>
+
+                    <div class="btn-row">
+                        <button type="button" id="btn-r1-checkA" class="btn-primary" disabled>📺 ピラミッドを判定する！</button>
+                        <button type="button" id="btn-r1-resetA" class="btn-secondary">🔄 やり直す</button>
+                    </div>
+                </div>
+
+                <!-- STEP 1-B：社会変遷タイムライン＆Society 5.0 -->
+                <div id="r1-stepB-area" style="display:none;">
+                    <div class="timeline-box">
+                        <div class="timeline-title">🕰️ 人類の社会変遷タイムライン（教科書 p.5 図3）</div>
+                        <div class="timeline-row">
+                            <div class="tl-node">🏹 1.0<br><strong>狩猟社会</strong></div>
+                            <span class="tl-arrow">→</span>
+                            <div class="tl-node">🌾 2.0<br><strong>農耕社会</strong></div>
+                            <span class="tl-arrow">→</span>
+                            <div class="tl-node">🏭 3.0<br><strong>工業社会</strong></div>
+                            <span class="tl-arrow">→</span>
+                            <div class="tl-node">💻 4.0<br><strong>情報社会</strong></div>
+                            <span class="tl-arrow">→</span>
+                            <div class="tl-node highlight-node">✨ 次世代<br><strong id="r1-soc-slot">【 ？？？ 】</strong></div>
+                        </div>
+                    </div>
+                    <div class="quiz-box">
+                        <p class="quiz-prompt" id="r1-qB-prompt"></p>
+                        <div class="choice-list" id="r1-qB-opts"></div>
+                    </div>
+                </div>
+
+                <div id="r1-feedback" class="feedback-box"></div>
+                <div class="btn-row" id="r1-next-row" style="display:none;">
+                    <button type="button" id="btn-to-rec2" class="btn-primary pulse-cta">🤖 収録②（AI・IoT・VR/AR/MR）へ →</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== 収録②：AI・IoT・VR/AR/MR・DX 解決ラボ（p.6〜7） ========== -->
+        <section id="screen-rec2" class="screen">
+            <div class="studio-card">
+                <div class="phase-head">
+                    <span class="phase-tag">REC 02 // p.6-7</span>
+                    <h2 class="phase-title">最新テック特集！IoT・VR・AR・MR・生成AI・DX 鑑定</h2>
+                    <span class="phase-sub-badge" id="r2-sub-badge">STEP 1/2：4大技術仕分け</span>
+                </div>
+
+                <div class="talk-strip">
+                    <img src="./avatar_penguin.svg" alt="チルペンギンAD">
+                    <div>
+                        <div class="talk-meta">🐧 チルペンギンAD</div>
+                        <p class="talk-text">4本の取材VTRに、正しい技術タグ（<code>IoT / VR / AR / MR</code>）を付けて放送チェックを通すペン！特に <strong>AR と MR の違い</strong> は要注意だペン！</p>
+                    </div>
+                </div>
+
+                <div class="tech-missions" id="r2-missions"></div>
+
+                <div class="btn-row">
+                    <button type="button" id="btn-r2-check" class="btn-primary pulse-cta">📡 4件まとめて放送チェック！</button>
+                </div>
+
+                <div id="r2-quiz-wrap" class="quiz-box" style="display:none;">
+                    <p class="quiz-prompt" id="r2-quiz-prompt"></p>
+                    <div class="choice-list" id="r2-quiz-opts"></div>
+                </div>
+
+                <div id="r2-feedback" class="feedback-box"></div>
+                <div class="btn-row" id="r2-next-row" style="display:none;">
+                    <button type="button" id="btn-to-rec3" class="btn-primary pulse-cta">🔥 収録③（SNS拡散シミュレータ）へ →</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== 収録③：SNS失言拡散シミュレータ（情報の3特性：p.8〜9） ========== -->
+        <section id="screen-rec3" class="screen">
+            <div class="studio-card">
+                <div class="phase-head">
+                    <span class="phase-tag">REC 03 // p.8-9</span>
+                    <h2 class="phase-title">SNS失言拡散シミュレータ（残存性・複製性・伝播性）</h2>
+                    <span class="phase-sub-badge" id="r3-sub-badge">STEP 1/2：投稿＆削除の衝撃実験</span>
+                </div>
+
+                <div class="talk-strip banana" id="r3-talk">
+                    <img id="r3-avatar" src="./avatar_banana.svg" alt="ボクバナナ">
+                    <div>
+                        <div class="talk-meta" id="r3-speaker">🍌 インフルエンサー・ボクバナナ</div>
+                        <p class="talk-text" id="r3-line">「テレビ局の弁当、昨日から賞味期限切れで草www」って投稿しちゃうバナナ〜！マズかったら後で削除すればセーフでしょ？</p>
+                    </div>
+                </div>
+
+                <div class="btn-row-compact" style="margin-bottom:10px;">
+                    <button type="button" id="btn-r3-post" class="btn-primary pulse-cta">📱 ① 失言をSNSに投稿する（拡散開始！）</button>
+                    <button type="button" id="btn-r3-delete" class="btn-cyan" disabled>🗑️ ② 慌てて元の投稿を削除する！</button>
+                    <button type="button" id="btn-r3-reset" class="btn-secondary">🔄 やり直す</button>
+                </div>
+
+                <div class="stat-grid-4">
+                    <div class="stat-tile"><span>元の投稿の状態</span><strong id="r3-orig-state">未投稿</strong></div>
+                    <div class="stat-tile ng-tile"><span>拡散リーチ（伝播性）</span><strong id="r3-reach">0 人</strong></div>
+                    <div class="stat-tile ng-tile"><span>他人のスクショ（複製性）</span><strong id="r3-copies">0 枚</strong></div>
+                    <div class="stat-tile warn-tile"><span>ネット残存コピー（残存性）</span><strong id="r3-remain">0 枚</strong></div>
+                </div>
+
+                <div class="canvas-box">
+                    <div class="canvas-cap">🌐 SNS拡散ネットワーク図（黄＝元投稿 ／ 赤＝他人のスマホに保存されたスクショ＆魚拓）</div>
+                    <canvas id="canvas-r3-net" width="660" height="250"></canvas>
+                </div>
+
+                <div id="r3-quiz-wrap" class="quiz-box" style="display:none;">
+                    <p class="quiz-prompt" id="r3-quiz-prompt"></p>
+                    <div class="choice-list" id="r3-quiz-opts"></div>
+                </div>
+
+                <div id="r3-feedback" class="feedback-box"></div>
+                <div class="btn-row" id="r3-next-row" style="display:none;">
+                    <button type="button" id="btn-to-rec4" class="btn-primary pulse-cta">🫧 収録④（フィルターバブル＆デマ鑑定）へ →</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== 収録④：フィルターバブル＆エコーチェンバー・デマ・デバイド（p.10〜11） ========== -->
+        <section id="screen-rec4" class="screen">
+            <div class="studio-card">
+                <div class="phase-head">
+                    <span class="phase-tag">REC 04 // p.10-11</span>
+                    <h2 class="phase-title">フィルターバブル体験 ＆ デマ・健康・デジタルデバイド</h2>
+                    <span class="phase-sub-badge" id="r4-sub-badge">STEP 1/2：SNS泡体験ラボ</span>
+                </div>
+
+                <div class="talk-strip" id="r4-talk">
+                    <img id="r4-avatar" src="./avatar_penguin.svg" alt="チルペンギンAD">
+                    <div>
+                        <div class="talk-meta" id="r4-speaker">🐧 チルペンギンAD</div>
+                        <p class="talk-text" id="r4-line">仮想SNSで「🍌バナナ最強派」の投稿に <strong>❤️いいねを3回</strong> 押してみるペン！おすすめアルゴリズムが画面をどう変えるか観察するペン！</p>
+                    </div>
+                </div>
+
+                <!-- STEP 1-A：仮想SNSタイムライン -->
+                <div id="r4-stepA-area">
+                    <div class="bubble-meter-bar">
+                        <div class="bubble-meter-head">
+                            <span>🫧 フィルターバブル＆エコーチェンバー濃度</span>
+                            <strong id="r4-bubble-pct">0%（多様な意見が見える状態）</strong>
+                        </div>
+                        <div class="bubble-track">
+                            <div class="bubble-fill" id="r4-bubble-fill" style="width:0%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="sns-feed" id="r4-feed"></div>
+
+                    <div id="r4-q1-wrap" class="quiz-box" style="display:none;">
+                        <p class="quiz-prompt" id="r4-q1-prompt"></p>
+                        <div class="choice-list" id="r4-q1-opts"></div>
+                    </div>
+                </div>
+
+                <!-- STEP 1-B：フェイクニュース・テクノストレス・デジタルデバイド（2026本試型） -->
+                <div id="r4-stepB-area" style="display:none;">
+                    <div class="quiz-box">
+                        <p class="quiz-prompt" id="r4-q2-prompt"></p>
+                        <div class="choice-list" id="r4-q2-opts"></div>
+                    </div>
+                </div>
+
+                <div id="r4-feedback" class="feedback-box"></div>
+                <div class="btn-row" id="r4-next-row" style="display:none;">
+                    <button type="button" id="btn-to-rec5" class="btn-primary pulse-cta">🎓 収録⑤（チーフD 昇進試験8問）へ →</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== 収録⑤：共通テスト実戦・チーフD 昇進試験（全8問＋誤答のみ再特訓） ========== -->
+        <section id="screen-rec5" class="screen">
+            <div class="studio-card">
+                <div class="phase-head">
+                    <span class="phase-tag">FINAL EXAM</span>
+                    <h2 class="phase-title">共通テスト実戦・情報社会テレビ局 チーフD昇進試験</h2>
+                    <span class="phase-sub-badge" id="r5-mode-badge">全8問・通常試験</span>
+                </div>
+
+                <div id="exam-question-area">
+                    <div class="exam-progress-bar">
+                        <span id="exam-progress-text">第 1 問 / 全 8 問</span>
+                        <span id="exam-score-text">今回正解：0 / 8</span>
+                    </div>
+                    <div class="exam-q-card">
+                        <span class="exam-tag" id="exam-q-tag">Q1</span>
+                        <p class="exam-q-text" id="exam-q-text"></p>
+                        <div class="choice-list" id="exam-q-opts"></div>
+                        <div id="exam-q-feedback" class="feedback-box"></div>
+                        <div class="btn-row" id="exam-next-row" style="display:none; margin-top:12px;">
+                            <button type="button" id="btn-exam-next" class="btn-primary">次の問題へ →</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="exam-summary-area" style="display:none;">
+                    <div class="exam-summary-box">
+                        <h3 id="exam-summary-title">採点完了！</h3>
+                        <p id="exam-summary-desc"></p>
+                        <div class="btn-row" id="exam-summary-btns"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== クリア画面：放送完了レポート ＆ あいことば ========== -->
+        <section id="screen-clear" class="screen">
+            <div class="studio-card">
+                <div class="clear-banner-wrap">
+                    <img src="./clear_tv.jpg" alt="特番オンエア大成功！控え室でお祝い">
+                </div>
+
+                <div class="title-head">
+                    <h1>🏆 特番オンエア大成功！チーフD 昇進決定</h1>
+                    <p class="title-sub">第1章（p.4〜p.11）の情報社会とメディアリテラシーを完全制覇したペン！ココア飲んで休むペン…</p>
+                </div>
+
+                <div class="report-sheet">
+                    <div class="onair-badge-mark">ON AIR<br>完了</div>
+                    <h3 class="report-title">🎬 第1章（p.4〜p.11）特番 放送完了レポート</h3>
+                    <table class="report-table">
+                        <tbody>
+                            <tr><th>収録① データ→知識</th><td>データ・情報・知識の3階層 ＆ Society 5.0 タイムライン構築完了</td></tr>
+                            <tr><th>収録② AI・IoT・XR</th><td>IoT / VR / AR / MR の4技術仕分け ＆ 生成AI・DX 検証完了</td></tr>
+                            <tr><th>収録③ SNS拡散実験</th><td id="clear-r3-stat">削除しても消えないスクショで残存性・複製性・伝播性を体感</td></tr>
+                            <tr><th>収録④ 泡とデマ鑑定</th><td>フィルターバブル＆エコーチェンバー脱出・一次情報・デジタルデバイド立証</td></tr>
+                            <tr><th>収録⑤ 昇進試験（全8問）</th><td id="clear-exam-stat">全8問コンプリート！</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="passcode-card">
+                    <div class="passcode-head">📩 Google Classroom の解答欄に以下の「あいことば」を貼り付けて提出してください。</div>
+                    <div class="passcode-row">
+                        <div class="passcode-val" id="keyword-val">フィルターバブルの泡の中で1次情報を叫ぶペンギン</div>
+                        <button type="button" id="btn-copy-keyword" class="btn-copy">📋 コピーする</button>
+                    </div>
+                    <div class="passcode-toast" id="copy-toast"></div>
+                </div>
+
+                <div class="btn-row">
+                    <button type="button" id="btn-replay-exam" class="btn-secondary">🔁 昇進試験をもう一度解く</button>
+                    <button type="button" id="btn-back-title" class="btn-primary">📺 スタジオ（表紙）に戻る</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="app-footer">
+        BGM: 魔王魂
+    </footer>
+
+    <script src="./lego-ui.js"></script>
+    <script src="./lego-suite.js"></script>
+    <script src="./main.js"></script>
+    <script src="./suite_exam.js"></script>
+</body>
+</html>
